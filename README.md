@@ -9,8 +9,6 @@
 <br>
 
 <div align="center">
-  <img width="600" alt="Screenshot 2026-12-09 2 36 01 AM" src="https://github.com/user-attachments/assets/ba13b730-c752-47ea-989d-396a7f666b61" />
-  <br><br>
   <img width="600" alt="Screenshot 2026-12-09 2 27 57 AM" src="https://github.com/user-attachments/assets/7e34f988-b12a-41ef-9a52-ca8c1b095aab" />
   <br><br>
   <img width="600" alt="Screenshot 2026-12-09 2 27 50 AM" src="https://github.com/user-attachments/assets/b989fc27-a78d-44c7-b2ca-f1d6c7be9593" />

@@ -1,4 +1,4 @@
-![icon](/data/artwork/icon/no.bragefuglseth.Keypunch.svg)
+<img width="1400" height="1400" alt="Untitled Design (4) (1)" src="https://github.com/user-attachments/assets/6b58d880-51b8-4d83-8130-28408e90360c" />
 
 # Keypunch++
 
@@ -7,12 +7,11 @@ Keypunch++ is an enhanced version of Keypunch with editable keyboard shortcuts,
 and Dark themes. Open **Preferences** from the main menu to configure them.
 Shortcut and theme choices are saved automatically.
 
-[![Available on Flathub](https://img.shields.io/flathub/downloads/no.bragefuglseth.Keypunch?logo=flathub&labelColor=77767b&color=4a90d9)](https://flathub.org/apps/no.bragefuglseth.Keypunch)
-[![Chat on Matrix](https://img.shields.io/badge/chat-%23keypunch%3Agnome.org-mediumorchid?style=flat&logo=matrix)](https://matrix.to/#/#keypunch:gnome.org)
-[![Proudly part of GNOME Circle](https://circle.gnome.org/assets/button/badge.svg)](https://circle.gnome.org)
-[![Please do not theme this app](https://stopthemingmy.app/badge.svg)](https://stopthemingmy.app)
 
-![screenshot](/data/screenshots/2-ready.png)
+<img width="900" height="450" alt="Screenshot 2026-12-09 2 27 27 AM" src="https://github.com/user-attachments/assets/7f32da37-4830-4963-95a5-1e2f3332a347" />
+<img width="900" height="450" alt="Screenshot 2026-12-09 2 27 27 AM" src="https://github.com/user-attachments/assets/560518d0-c304-46fc-8d08-0edfa5ef86a7" />
+<img width="900" height="450" alt="Screenshot 2026-12-09 2 27 50 AM" src="https://github.com/user-attachments/assets/f73feec0-d200-45f0-a8a6-83bc563647ae" />
+
 
 There is no doubt that typing on a keyboard is an essential skill in the digital age. Typing fast and accurately gives you more opportunities, more time for what matters to you, and a sense of self-accomplishment.
 
@@ -24,51 +23,73 @@ Get ready to accelerate your typing!
 
 ## Installation
 
-Keypunch is available on Flathub.
+## Installation
 
-[<img width="240" alt="Download on Flathub" src="https://flathub.org/api/badge?svg&locale=en"/>](https://flathub.org/apps/no.bragefuglseth.Keypunch)
+### Option 1: Pre-Compiled Release (Fastest — Linux x86_64)
 
-## GNOME Circle
+Skip the ~30-minute Rust/libadwaita compilation by downloading the pre-compiled release archive from the [Releases](../../releases) page:
 
-Keypunch is proudly part of GNOME Circle, an initiative that champions the
-great software that is available for the GNOME platform. For more information,
-visit the GNOME Circle website.
+1. Download `Keypunch++-linux-x86_64.tar.gz` from the latest release.
+2. Extract and run the included installer script:
+   ```bash
+   tar -xzvf Keypunch++-linux-x86_64.tar.gz
+   chmod +x install.sh
+   ./install.sh
+   ```
+3. Launch the app from your terminal or app menu:
+   ```bash
+   keypunch
+   ```
 
-[<img width="240" src="https://circle.gnome.org/assets/button/circle-button-fullcolor.svg">](https://circle.gnome.org)
+*(Note: Ensure you have the standard GTK4 and libadwaita runtime libraries installed on your system: `libgtk-4-1` and `libadwaita-1-0` on Debian/Ubuntu, or `gtk4` and `libadwaita` on Arch/Fedora.)*
 
-## Contributing
+---
 
-Contributions are extremely welcome. To see how you can help with issue reporting, development, and translations, consult Keypunch's [contribution guide](https://welcome.gnome.org/app/Keypunch). For project-specific documentation, such as how to add a new text language, see [CONTRIBUTING.md](CONTRIBUTING.md). Note that Keypunch does not accept LLM-generated contributions.
+### Option 2: Build Locally from Source
 
-Please take this into consideration as well:
+#### 1. Install Build Dependencies
 
-- This project follows the [GNOME Code of Conduct](https://conduct.gnome.org).
-- Only Flatpak is officially supported.
-- If you want to contribute major changes, please discuss them beforehand to verify that they are suitable for the project.
+* **Debian / Ubuntu / ChromeOS (Crostini):**
+  ```bash
+  sudo apt update && sudo apt install -y \
+    git cargo rustc meson ninja-build \
+    libgtk-4-dev libadwaita-1-dev blueprint-compiler gettext
+  ```
 
-## Name
+* **Arch Linux / CachyOS:**
+  ```bash
+  sudo pacman -S --needed \
+    git rust meson ninja gtk4 libadwaita blueprint-compiler gettext
+  ```
 
-In addition to sounding neat, "Keypunch" is the name of an [actual keyboard device](https://en.wikipedia.org/wiki/Keypunch) used for creating punched cards. It might have gone out of fashion, but the fun of typing has not!
+* **Fedora:**
+  ```bash
+  sudo dnf install -y \
+    git cargo rust meson ninja-build \
+    gtk4-devel libadwaita-devel blueprint-compiler gettext
+  ```
 
-## Roadmap
+#### 2. Clone, Compile, and Install
 
-- Caps Lock indication
-- Logging of typing speed/accuracy over time, and a nice statistics dialog 
-  to view / export these statistics
-- Break reminders (displayed after sessions if the app has been continuously 
-  in use for a long time, to avoid finger strain)
-- Frustration relief (stop the session and suggest taking a break when people 
-  are obviously mashing keys randomly in frustration)
-- Practice mode / typing guide (?)
-- Local-first p2p multiplayer mode (?)
+Use `--buildtype=release` so Meson compiles the optimized release build with the standard application icon and header bar:
 
-## Join the Community
+```bash
+git clone https://github.com/<your-username>/Keypunch-Plus-Plus.git
+cd Keypunch-Plus-Plus
+meson setup build --buildtype=release
+meson compile -C build
+sudo meson install -C build
+```
 
-Any questions about the app? Or do you just want to hang out and share your typing results? Join the [Keypunch room](https://matrix.to/#/#keypunch:gnome.org) on Matrix! We can't wait to see you there.
+*(Note: The initial compile builds `gtk4-rs` and `libadwaita-rs` from scratch and can take 10–30 minutes depending on your CPU/RAM. Subsequent rebuilds take only a few seconds.)*
 
-## Support Keypunch
+#### 3. Run
 
-If you're enjoying Keypunch, I'm glad to hear that! Tag me on Mastodon and let me know! I don't accept donations through a lot of platforms at the moment, but if you happen to live in a Nordic country and have access to Vipps or MobilePay, feel free to throw some money into my virtual tip jar:
+```bash
+keypunch
+```
 
-[![Donate with Vipps](/data/assets/vipps_button.svg)](https://qr.vipps.no/box/c18bade5-d2c3-48a2-91ec-2eb235590bea/pay-in)
-[![Donate with MobilePay](/data/assets/mobilepay_button.svg)](https://qr.mobilepay.dk/box/c18bade5-d2c3-48a2-91ec-2eb235590bea/pay-in)
+## Credits
+
+Keypunch++ is a unofficial fork of [Keypunch](https://github.com/bragefuglseth/keypunch) by Brage Fuglseth, licensed under the GNU General Public License v3.0 (`GPL-3.0-or-later`). This project is not condoned by the GNOME team or Brage Fuglseth. Bug fixes made by Kimi K3.1 Pro.
+

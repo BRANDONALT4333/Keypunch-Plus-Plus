@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="220" alt="Keypunch++ Logo" src="https://github.com" />
+  <img width="220" alt="Keypunch++ Logo" src="https://github.com/user-attachments/assets/09a3843b-e9aa-469b-868b-44fc424e7cce" />
 
   # Keypunch++
 
@@ -9,11 +9,11 @@
 <br>
 
 <div align="center">
-  <img width="600" alt="Keypunch++ Screenshot 1" src="https://github.com" />
+  <img width="600" alt="Screenshot 2026-12-09 2 36 01 AM" src="https://github.com/user-attachments/assets/ba13b730-c752-47ea-989d-396a7f666b61" />
   <br><br>
-  <img width="600" alt="Keypunch++ Screenshot 2" src="https://github.com" />
+  <img width="600" alt="Screenshot 2026-12-09 2 27 57 AM" src="https://github.com/user-attachments/assets/7e34f988-b12a-41ef-9a52-ca8c1b095aab" />
   <br><br>
-  <img width="600" alt="Keypunch++ Screenshot 3" src="https://github.com" />
+  <img width="600" alt="Screenshot 2026-12-09 2 27 50 AM" src="https://github.com/user-attachments/assets/b989fc27-a78d-44c7-b2ca-f1d6c7be9593" />
 </div>
 
 <br>
@@ -69,7 +69,7 @@ Skip source compilation by downloading the pre-compiled archive from the [Releas
 #### 2. Clone, Compile, and Install
 
 ```bash
-git clone https://github.com<your-username>/Keypunch-Plus-Plus.git
+git clone https://github.com/<your-username>/Keypunch-Plus-Plus.git
 cd Keypunch-Plus-Plus
 meson setup build --buildtype=release
 meson compile -C build
@@ -85,5 +85,6 @@ keypunch
 
 ## Credits & Disclaimer
 
-Keypunch++ is a unofficial fork of [Keypunch](https://github.com/bragefuglseth/keypunch) by Brage Fuglseth, licensed under the GNU General Public License v3.0 (`GPL-3.0-or-later`). This project is not condoned by the GNOME team or Brage Fuglseth. Bug fixes made by Kimi K3.1 Pro.
+Keypunch++ is an unofficial fork of [Keypunch](https://github.com) by Brage Fuglseth, licensed under the GNU General Public License v3.0 (`GPL-3.0-or-later`). This project is not affiliated with, endorsed, or condoned by the GNOME team or Brage Fuglseth. Bug fixes by Kimi K3.1 Pro.
 
+<br>

@@ -1,0 +1,501 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the keypunch package.
+# alp10711 <93343276+alp10711@users.noreply.github.com>, 2024.
+# Philipp Kiemle <l10n@prly.mozmail.com>, 2025.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: keypunch\n"
+"Report-Msgid-Bugs-To: https://github.com/bragefuglseth/keypunch/issues\n"
+"POT-Creation-Date: 2026-06-30 23:18+0000\n"
+"PO-Revision-Date: 2026-07-02 21:23+0200\n"
+"Last-Translator: Gabriel Brand <gabr.brand@gmail.com>\n"
+"Language-Team: \n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.9\n"
+
+#: data/dev.bragefuglseth.Keypunch.desktop.in.in:2
+#: data/dev.bragefuglseth.Keypunch.metainfo.xml.in.in:7
+#: src/widgets/window.blp:24
+msgid "Keypunch"
+msgstr "Keypunch"
+
+#: data/dev.bragefuglseth.Keypunch.desktop.in.in:3
+#: data/dev.bragefuglseth.Keypunch.metainfo.xml.in.in:8
+msgid "Practice your typing skills"
+msgstr "Üben Sie Ihre Tippfähigkeiten"
+
+#: data/dev.bragefuglseth.Keypunch.desktop.in.in:9
+msgid ""
+"typing;trainer;touch typing;keyboard;speed;wpm;words per "
+"minute;accuracy;test;"
+msgstr ""
+"typing;trainer;touch typing;keyboard;speed;wpm;words per "
+"minute;accuracy;test;Tippen;Trainer;Tippen mit dem "
+"Finger;Tastatur;Geschwindigkeit;wpm;Wörter pro Minute;Genauigkeit;Test;"
+
+#: data/dev.bragefuglseth.Keypunch.metainfo.xml.in.in:13
+msgid ""
+"There is no doubt that typing on a keyboard is an essential skill in the "
+"digital age. Typing fast and accurately gives you more opportunities, more "
+"time for what matters to you, and a sense of self-accomplishment."
+msgstr ""
+"Es besteht kein Zweifel, dass das Tippen auf einer Tastatur eine wesentliche "
+"Fähigkeit im digitalen Zeitalter ist. Wer schnell und präzise tippen kann, "
+"hat mehr Möglichkeiten, mehr Zeit für das, was ihm wichtig ist, und ein "
+"Gefühl der Selbstverwirklichung."
+
+#: data/dev.bragefuglseth.Keypunch.metainfo.xml.in.in:18
+msgid ""
+"Keypunch lets you practice typing. Thanks to fast-paced sessions with "
+"instant feedback afterwards and a plethora of available languages, you might "
+"even have a little fun doing so. With determination, proper technique and "
+"some time, you will observe a noticeable increase in both the speed and the "
+"accuracy of which your thoughts and ideas are put into words on the screen."
+msgstr ""
+"Mit Keypunch können Sie das Tippen üben. Dank schneller Übungen mit "
+"sofortigem Feedback und einer Vielzahl verfügbarer Sprachen werden Sie dabei "
+"vielleicht sogar ein wenig Spaß haben. Mit Entschlossenheit, der richtigen "
+"Technik und etwas Zeit werden Sie eine spürbare Verbesserung sowohl der "
+"Geschwindigkeit, als auch der Genauigkeit feststellen, mit der Ihre Gedanken "
+"und Ideen auf dem Bildschirm in Worte gefasst werden."
+
+#: data/dev.bragefuglseth.Keypunch.metainfo.xml.in.in:25
+msgid ""
+"If you are already a racer at typing, Keypunch still has something for you. "
+"Try practicing with numbers and punctuation, or choose your own text to type "
+"out as fast as you can."
+msgstr ""
+"Wenn Sie bereits ein Profi im Tippen sind, hat Keypunch trotzdem etwas für "
+"Sie. Versuchen Sie, mit Zahlen und Satzzeichen zu üben, oder wählen Sie "
+"Ihren eigenen Text aus, den Sie so schnell wie möglich abtippen möchten."
+
+#: data/dev.bragefuglseth.Keypunch.metainfo.xml.in.in:30
+msgid "Get ready to accelerate your typing!"
+msgstr "Bereiten Sie sich darauf vor, Ihr Tippen zu verbessern!"
+
+#: data/dev.bragefuglseth.Keypunch.metainfo.xml.in.in:33
+msgid ""
+"Keypunch is proudly part of GNOME Circle, an initiative that champions the "
+"great software that is available for the GNOME platform. For more "
+"information, visit the GNOME Circle website."
+msgstr ""
+"Keypunch ist stolzes Mitglied von GNOME Circle, einer Initiative, die sich "
+"für hervorragende Software für die GNOME-Plattform einsetzt. Um mehr zu "
+"erfahren, besuchen Sie die Webseite von GNOME Circle."
+
+#: data/dev.bragefuglseth.Keypunch.metainfo.xml.in.in:39
+msgid "In the middle of a session"
+msgstr "Mitten in einer Sitzung"
+
+#: data/dev.bragefuglseth.Keypunch.metainfo.xml.in.in:43
+msgid "Ready for typing"
+msgstr "Bereit zum Tippen"
+
+#: data/dev.bragefuglseth.Keypunch.metainfo.xml.in.in:47
+msgid "Session results"
+msgstr "Ergebnisse der Sitzung"
+
+#: data/dev.bragefuglseth.Keypunch.metainfo.xml.in.in:51
+msgid "Language selection"
+msgstr "Sprachauswahl"
+
+#: data/dev.bragefuglseth.Keypunch.metainfo.xml.in.in:55
+msgid "Custom text entry"
+msgstr "Benutzerdefinierter Texteintrag"
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:20
+msgid "Window Width"
+msgstr "Fensterbreite"
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:24
+msgid "Window Height"
+msgstr "Fensterhöhe"
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:28
+msgid "Window Maximization"
+msgstr "Fenstermaximierung"
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:32
+msgid "Session Type"
+msgstr "Sitzungstyp"
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:36
+msgid "Session Duration"
+msgstr "Sitzungsdauer"
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:37
+msgid "The duration of time-based sessions"
+msgstr "Die Dauer zeitbasierter Sitzungen"
+
+#. Translators: Insert the language code of your language here, for example "nb" for Norwegian Bokmaal. Do not remove the quotation marks. It's doesn't matter if there isn't a word list for the language in `data/word_lists` right now, the app will fall back to English in that case and start using the list if it becomes available in the future.
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:41
+msgid "\"en\""
+msgstr "\"de\""
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:42
+#: src/widgets/results_view.blp:127 src/widgets/text_language_dialog.blp:24
+#: src/widgets/text_language_dialog.blp:32
+#: src/widgets/text_language_dialog.blp:58
+msgid "Text Language"
+msgstr "Textsprache"
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:43
+msgid "The code of the language used for automatically generated text"
+msgstr ""
+"Der Code der Sprache, die für automatisch generierten Text verwendet wird"
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:47
+msgid "Recent Languages"
+msgstr "Zuletzt verwendete Sprachen"
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:48
+msgid "Languages shown in the list of recent ones in the text language dialog"
+msgstr ""
+"Sprachen, die in der Liste der zuletzt verwendeten Sprachen im Dialogfeld "
+"der Textsprache angezeigt werden"
+
+#. Translators: This is the default text for custom typing sessions. Do not translate it literally, and do not remove the quotation marks. Replace it with an appropriate "sample sentence" from your language instead. The original text is an English pangram, so you can e.g. find a pangram in your language: https://clagnut.com/blog/2380
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:52
+msgid "\"The quick brown fox jumps over the lazy dog.\""
+msgstr "\"Falsches Üben von Xylophonmusik quält jeden größeren Zwerg\""
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:53
+#: src/widgets/custom_text_dialog.blp:24 src/widgets/custom_text_dialog.blp:45
+msgid "Custom Text"
+msgstr "Benutzerdefinierter Text"
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:54
+msgid "Text displayed when “Custom” is chosen from the session menu"
+msgstr ""
+"Der Text wird angezeigt, wenn „Benutzerdefiniert“ aus dem Sitzungsmenü "
+"gewählt wird"
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:58
+msgid "Personal Best"
+msgstr "Persönliche Bestleistung"
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:59
+msgid ""
+"The current highest amount of WPM received for each session type / duration "
+"and language"
+msgstr ""
+"Die aktuell höchste erhaltene WPM für jede Sitzungsart / Dauer und Sprache"
+
+#: data/resources/shortcuts-dialog.ui:6
+msgctxt "shortcut dialog"
+msgid "General"
+msgstr "Allgemein"
+
+#: data/resources/shortcuts-dialog.ui:9
+msgctxt "shortcut dialog"
+msgid "Open Menu"
+msgstr "Menü öffnen"
+
+#: data/resources/shortcuts-dialog.ui:15 data/resources/shortcuts-dialog.ui:39
+msgctxt "shortcut dialog"
+msgid "Text Language"
+msgstr "Textsprache"
+
+#: data/resources/shortcuts-dialog.ui:21
+msgctxt "shortcut dialog"
+msgid "Cancel Test"
+msgstr "Test abbrechen"
+
+#: data/resources/shortcuts-dialog.ui:27
+msgctxt "shortcut dialog"
+msgid "Keyboard Shortcuts"
+msgstr "Tastenkürzel"
+
+#: data/resources/shortcuts-dialog.ui:33
+msgctxt "shortcut dialog"
+msgid "Close Window"
+msgstr "Fenster schließen"
+
+#: src/widgets/custom_text_dialog.blp:56
+msgid "Insert custom text…"
+msgstr "Benutzerdefinierten Text einfügen …"
+
+#: src/widgets/custom_text_dialog.blp:92
+msgid "_Save"
+msgstr "_Speichern"
+
+#: src/widgets/results_view.blp:53
+msgid "New Personal Best for Configuration"
+msgstr "Neue persönliche Bestleistung für Konfiguration"
+
+#: src/widgets/results_view.blp:64
+msgid "Words per Minute"
+msgstr "Wörter pro Minute"
+
+#: src/widgets/results_view.blp:85
+msgid "Accuracy"
+msgstr "Genauigkeit"
+
+#: src/widgets/results_view.blp:101 src/widgets/window.blp:167
+msgid "Test Type"
+msgstr "Testtyp"
+
+#: src/widgets/results_view.blp:114 src/widgets/window.blp:175
+msgid "Test Duration"
+msgstr "Testdauer"
+
+#: src/widgets/results_view.rs:165
+#, rust-format
+msgid "{}%"
+msgstr "{}%"
+
+#: src/widgets/results_view.rs:171 src/widgets/window.blp:169
+msgid "Custom"
+msgstr "Benutzerdefiniert"
+
+#: src/widgets/results_view.rs:173 src/widgets/window.blp:169
+msgid "Simple"
+msgstr "Einfach"
+
+#: src/widgets/results_view.rs:174 src/widgets/window.blp:169
+msgid "Advanced"
+msgstr "Fortgeschritten"
+
+#. Translators: The `{}` blocks will be replaced with the number of minutes
+#. and seconds. Do not translate them!
+#: src/widgets/results_view.rs:200
+#, rust-format
+msgid "{}m {}s"
+msgstr "{}m {}s"
+
+#. Translators: The `{}` block will be replaced with the number of minutes.
+#. Do not translate it!
+#: src/widgets/results_view.rs:204
+#, rust-format
+msgid "{} minute"
+msgid_plural "{} minutes"
+msgstr[0] "{} Minute"
+msgstr[1] "{} Minuten"
+
+#. Translators: The `{}` block will be replaced with the number of seconds.
+#. Do not translate it!
+#: src/widgets/results_view.rs:208
+#, rust-format
+msgid "{} second"
+msgid_plural "{} seconds"
+msgstr[0] "{} Sekunde"
+msgstr[1] "{} Sekunden"
+
+#: src/widgets/text_language_dialog.blp:40
+#: src/widgets/text_language_dialog.blp:180
+#: src/widgets/text_language_dialog.blp:209
+msgid "Add Language"
+msgstr "Sprache hinzufügen"
+
+#: src/widgets/text_language_dialog.blp:70
+#: src/widgets/text_language_dialog.blp:74
+msgid "Search languages…"
+msgstr "Sprachen suchen …"
+
+#. Translators: Recent languages in text languages list
+#: src/widgets/text_language_dialog.blp:98
+msgid "Recent"
+msgstr "Zuletzt"
+
+#. Translators: Other languages in text languages list
+#: src/widgets/text_language_dialog.blp:103
+msgid "Other"
+msgstr "Andere"
+
+#: src/widgets/text_language_dialog.blp:123
+msgid "Search Results"
+msgstr "Suchergebnisse"
+
+#: src/widgets/text_language_dialog.blp:159
+msgid "No Matches"
+msgstr "Keine Treffer"
+
+#: src/widgets/text_language_dialog.blp:167
+msgid "Try a different search"
+msgstr "Versuchen Sie einen anderen Suchbegriff"
+
+#: src/widgets/text_language_dialog.blp:218
+msgid ""
+"You can help add a new text language to Keypunch by submitting a language "
+"request on GitHub. A GitHub account and some language knowledge is required."
+msgstr ""
+"Sie können helfen, eine neue Textsprache zu Keypunch hinzuzufügen, indem Sie "
+"eine Sprachanfrage auf GitHub einreichen. Ein GitHub-Konto und einige "
+"Sprachkenntnisse sind erforderlich."
+
+#: src/widgets/text_language_dialog.blp:233
+msgid "_Create Request"
+msgstr "_Anfrage erstellen"
+
+#: src/widgets/text_view.blp:28
+msgid "Text View"
+msgstr "Textansicht"
+
+#: src/widgets/window.blp:150
+msgid "Restart"
+msgstr "Neu starten"
+
+#: src/widgets/window.blp:178
+msgid "15 seconds"
+msgstr "15 Sekunden"
+
+#: src/widgets/window.blp:179
+msgid "30 seconds"
+msgstr "30 Sekunden"
+
+#: src/widgets/window.blp:180
+msgid "1 minute"
+msgstr "1 Minute"
+
+#: src/widgets/window.blp:181
+msgid "5 minutes"
+msgstr "5 Minuten"
+
+#: src/widgets/window.blp:182
+msgid "10 minutes"
+msgstr "10 Minuten"
+
+#: src/widgets/window.blp:191
+msgid "_Edit Text"
+msgstr "Text _bearbeiten"
+
+#: src/widgets/window.blp:220
+msgid "Main Menu"
+msgstr "Hauptmenü"
+
+#: src/widgets/window.blp:238
+msgid "Just Start Typing"
+msgstr "Tippen Sie einfach los"
+
+#. Translators: "Entry" here is the act of entering text
+#: src/widgets/window.blp:247
+msgid "_Enable Entry"
+msgstr "_Eingabe aktivieren"
+
+#: src/widgets/window.blp:273
+msgid "Results"
+msgstr "Ergebnisse"
+
+#: src/widgets/window.blp:298 src/widgets/window.blp:334
+msgid "_Continue"
+msgstr "_Fortsetzen"
+
+#: src/widgets/window.blp:325
+msgid "Test Cancelled"
+msgstr "Test abgebrochen"
+
+#: src/widgets/window.blp:326
+msgid ""
+"The test has been cancelled due to an excessive amount of invalid "
+"keystrokes. This will not affect your typing statistics."
+msgstr ""
+"Der Test wurde aufgrund zu vieler ungültiger Tastenanschläge abgebrochen. "
+"Dies wird Ihre Tippstatistiken nicht beeinflussen."
+
+#: src/widgets/window.blp:368
+msgid "Text _Language"
+msgstr "Text_sprache"
+
+#: src/widgets/window.blp:373
+msgid "_Keyboard Shortcuts"
+msgstr "_Tastenkürzel"
+
+#: src/widgets/window.blp:378
+msgid "_About Keypunch"
+msgstr "_Info zu Keypunch"
+
+#: src/widgets/window.rs:195
+msgid "Donate"
+msgstr "Spenden"
+
+#: src/widgets/window.rs:198
+msgid "Orthography by"
+msgstr "Rechtschreibung von"
+
+#. Translators: Replace "translator-credits" with your names, one name per line
+#: src/widgets/window.rs:216
+msgid "translator-credits"
+msgstr ""
+"alp10711 <93343276+alp10711@users.noreply.github.com>\n"
+"Philipp Kiemle <l10n@prly.mozmail.com>\n"
+"Gabriel Brand <gabr.brand@gmail.com>"
+
+#: src/widgets/window.rs:221
+msgid "Special thanks to"
+msgstr "Besonderer Dank geht an"
+
+#. Translators: Metainfo for the app Fretboard. <https://github.com/bragefuglseth/fretboard>
+#: src/widgets/window.rs:228
+msgid "Fretboard"
+msgstr "Griffbrett"
+
+#. Translators: Metainfo for the app Fretboard. <https://github.com/bragefuglseth/fretboard>
+#: src/widgets/window.rs:230
+msgid "Look up guitar chords"
+msgstr "Gitarrenakkorde nachschlagen"
+
+#. Translators: This is shown as a warning by GNOME Shell before logging out or shutting off the system in the middle of a typing test, alongside Keypunch's name and icon
+#: src/widgets/window/typing_test.rs:336
+msgid "Ongoing typing test"
+msgstr "Laufender Tipptest"
+
+#. Translators: The format of the timer. The first `{}` block will be replaced
+#. with the minutes passed, and the second one will be replaced with the seconds
+#. passed. Do not translate the `{}` blocks. Note that the `∶` sign is a special
+#. Unicode character; if your language doesn't use something completely different,
+#. you should probably copy and paste it from the original string.
+#: src/widgets/window/typing_test.rs:607 src/widgets/window/typing_test.rs:609
+#, rust-format
+msgid "{}∶{}"
+msgstr "{}∶{}"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Text Language"
+#~ msgstr "Textsprache"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Quit"
+#~ msgstr "Beenden"
+
+#~ msgid "Frustration Relief"
+#~ msgstr "Frustrationsabbau"
+
+#~ msgid "Frustration Detected"
+#~ msgstr "Frustration erkannt"
+
+#~ msgid ""
+#~ "You learn faster in a calm state of mind. Consider taking a break. The "
+#~ "test has been cancelled, and will not affect your typing statistics."
+#~ msgstr ""
+#~ "Sie lernen schneller, wenn Sie entspannt sind. Denken Sie über eine Pause "
+#~ "nach. Der Test wurde abgebrochen und wird Ihre Tippstatistik nicht "
+#~ "beeinflussen."
+
+#~ msgid "{} ⁄ {}"
+#~ msgstr "{} ⁄ {}"
+
+#~ msgid "Changes discarded"
+#~ msgstr "Änderungen verworfen"
+
+#~ msgid "Restore"
+#~ msgstr "Wiederherstellen"
+
+#~ msgid "Correctness"
+#~ msgstr "Korrektheit"
+
+#~ msgid "\"en_US\""
+#~ msgstr "\"de\""
+
+#~ msgid ""
+#~ "This is the initial release of Keypunch! Give it a spin and say what you "
+#~ "think."
+#~ msgstr ""
+#~ "Dies ist die Erstveröffentlichung von Keypunch! Probieren Sie es aus und "
+#~ "sagen Sie, was Sie davon halten."

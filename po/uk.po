@@ -1,0 +1,483 @@
+# Ukrainian translation of Keypunch.
+# Copyright (C) 2024 Keypunch Contributors
+# This file is distributed under the same license as the keypunch package.
+#
+# Yevhen Popok <xalt7x.service@gmail.com>, 2024.
+# Yuri Chornoivan <yurchor@ukr.net>, 2025, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: keypunch\n"
+"Report-Msgid-Bugs-To: https://github.com/bragefuglseth/keypunch/issues\n"
+"POT-Creation-Date: 2026-06-30 23:18+0000\n"
+"PO-Revision-Date: 2026-07-02 20:05+0300\n"
+"Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
+"Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
+"%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Generator: Lokalize 23.04.3\n"
+
+#: data/dev.bragefuglseth.Keypunch.desktop.in.in:2
+#: data/dev.bragefuglseth.Keypunch.metainfo.xml.in.in:7
+#: src/widgets/window.blp:24
+msgid "Keypunch"
+msgstr "Keypunch"
+
+#: data/dev.bragefuglseth.Keypunch.desktop.in.in:3
+#: data/dev.bragefuglseth.Keypunch.metainfo.xml.in.in:8
+msgid "Practice your typing skills"
+msgstr "Практикуйте свої навички друку"
+
+#: data/dev.bragefuglseth.Keypunch.desktop.in.in:9
+msgid ""
+"typing;trainer;touch typing;keyboard;speed;wpm;words per "
+"minute;accuracy;test;"
+msgstr ""
+"друк;тренажер;сенсорний друк;клавіатура;швидкість;сл/хв;слів за "
+"хвилину;точність;перевірка;"
+
+#: data/dev.bragefuglseth.Keypunch.metainfo.xml.in.in:13
+msgid ""
+"There is no doubt that typing on a keyboard is an essential skill in the "
+"digital age. Typing fast and accurately gives you more opportunities, more "
+"time for what matters to you, and a sense of self-accomplishment."
+msgstr ""
+"Немає сумнівів, що вміння друкувати на клавіатурі є важливим в цифрову "
+"епоху. Швидкість і точність друку надає вам більше можливостей, більше часу "
+"на те, що важливо для вас, і також відчуття самореалізації."
+
+#: data/dev.bragefuglseth.Keypunch.metainfo.xml.in.in:18
+msgid ""
+"Keypunch lets you practice typing. Thanks to fast-paced sessions with "
+"instant feedback afterwards and a plethora of available languages, you might "
+"even have a little fun doing so. With determination, proper technique and "
+"some time, you will observe a noticeable increase in both the speed and the "
+"accuracy of which your thoughts and ideas are put into words on the screen."
+msgstr ""
+"Keypunch дозволяє практикувати введення тексту. Завдяки швидкому темпу "
+"сеансів з миттєвим зворотним звʼязком і великій кількості доступних мов, ці "
+"вправи можуть навіть вас дещо розважити. Маючи цілеспрямованість, "
+"використовуючи правильну техніку та деякий час, ви помітите суттєве "
+"підвищення швидкості та точності перенесення ваших думок та ідей в слова на "
+"екрані."
+
+#: data/dev.bragefuglseth.Keypunch.metainfo.xml.in.in:25
+msgid ""
+"If you are already a racer at typing, Keypunch still has something for you. "
+"Try practicing with numbers and punctuation, or choose your own text to type "
+"out as fast as you can."
+msgstr ""
+"Якщо ви вже є пілотом у наборі тексту, Keypunch все одно має дещо для вас. "
+"Спробуйте потренуватися з цифрами та розділовими знаками, або ж виберіть "
+"власний текст і надрукуйте його якнайшвидше."
+
+#: data/dev.bragefuglseth.Keypunch.metainfo.xml.in.in:30
+msgid "Get ready to accelerate your typing!"
+msgstr "Приготуйтесь до пришвидшення в наборі тексту!"
+
+#: data/dev.bragefuglseth.Keypunch.metainfo.xml.in.in:33
+msgid ""
+"Keypunch is proudly part of GNOME Circle, an initiative that champions the "
+"great software that is available for the GNOME platform. For more "
+"information, visit the GNOME Circle website."
+msgstr ""
+"«Keypunch» пишається з того, що є частиною Кола GNOME, ініціативи, яка "
+"підтримує чудове програмне забезпечення, доступне для платформи GNOME. Для "
+"отримання додаткової інформації відвідайте вебсайт Кола GNOME."
+
+#: data/dev.bragefuglseth.Keypunch.metainfo.xml.in.in:39
+msgid "In the middle of a session"
+msgstr "Під час сеансу"
+
+#: data/dev.bragefuglseth.Keypunch.metainfo.xml.in.in:43
+msgid "Ready for typing"
+msgstr "Готові до набору тексту"
+
+#: data/dev.bragefuglseth.Keypunch.metainfo.xml.in.in:47
+msgid "Session results"
+msgstr "Результати сеансу"
+
+#: data/dev.bragefuglseth.Keypunch.metainfo.xml.in.in:51
+msgid "Language selection"
+msgstr "Вибір мови"
+
+#: data/dev.bragefuglseth.Keypunch.metainfo.xml.in.in:55
+msgid "Custom text entry"
+msgstr "Друк власного тексту"
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:20
+msgid "Window Width"
+msgstr "Ширина вікна"
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:24
+msgid "Window Height"
+msgstr "Висота вікна"
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:28
+msgid "Window Maximization"
+msgstr "Розгортання вікна"
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:32
+msgid "Session Type"
+msgstr "Тип сеансу"
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:36
+msgid "Session Duration"
+msgstr "Тривалість сеансу"
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:37
+msgid "The duration of time-based sessions"
+msgstr "Тривалість обмежених у часі сеансів"
+
+#. Translators: Insert the language code of your language here, for example "nb" for Norwegian Bokmaal. Do not remove the quotation marks. It's doesn't matter if there isn't a word list for the language in `data/word_lists` right now, the app will fall back to English in that case and start using the list if it becomes available in the future.
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:41
+msgid "\"en\""
+msgstr "\"uk\""
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:42
+#: src/widgets/results_view.blp:127 src/widgets/text_language_dialog.blp:24
+#: src/widgets/text_language_dialog.blp:32
+#: src/widgets/text_language_dialog.blp:58
+msgid "Text Language"
+msgstr "Мова тексту"
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:43
+msgid "The code of the language used for automatically generated text"
+msgstr "Код мови, яка використовується для автоматично згенерованого тексту"
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:47
+msgid "Recent Languages"
+msgstr "Нещодавні мови"
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:48
+msgid "Languages shown in the list of recent ones in the text language dialog"
+msgstr "Мови для показу в списку нещодавно використаних мов"
+
+#. Translators: This is the default text for custom typing sessions. Do not translate it literally, and do not remove the quotation marks. Replace it with an appropriate "sample sentence" from your language instead. The original text is an English pangram, so you can e.g. find a pangram in your language: https://clagnut.com/blog/2380
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:52
+msgid "\"The quick brown fox jumps over the lazy dog.\""
+msgstr "\"Чуєш їх, доцю, га? Кумедна ж ти, прощайся без ґольфів!\""
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:53
+#: src/widgets/custom_text_dialog.blp:24 src/widgets/custom_text_dialog.blp:45
+msgid "Custom Text"
+msgstr "Власний текст"
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:54
+msgid "Text displayed when “Custom” is chosen from the session menu"
+msgstr "Текст показується, коли вибрано \"Власний\" в меню сеансів"
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:58
+msgid "Personal Best"
+msgstr "Особистий рекорд"
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:59
+msgid ""
+"The current highest amount of WPM received for each session type / duration "
+"and language"
+msgstr ""
+"Найбільша поточна кількість слів за хвилину, зафіксована для кожного типу "
+"сеансу / тривалості та мови"
+
+#: data/resources/shortcuts-dialog.ui:6
+msgctxt "shortcut dialog"
+msgid "General"
+msgstr "Загальне"
+
+#: data/resources/shortcuts-dialog.ui:9
+#| msgid "Open Menu"
+msgctxt "shortcut dialog"
+msgid "Open Menu"
+msgstr "Відкрити меню"
+
+#: data/resources/shortcuts-dialog.ui:15 data/resources/shortcuts-dialog.ui:39
+msgctxt "shortcut dialog"
+msgid "Text Language"
+msgstr "Мова тексту"
+
+#: data/resources/shortcuts-dialog.ui:21
+msgctxt "shortcut dialog"
+msgid "Cancel Test"
+msgstr "Скасувати тест"
+
+#: data/resources/shortcuts-dialog.ui:27
+msgctxt "shortcut dialog"
+msgid "Keyboard Shortcuts"
+msgstr "Клавіатурні скорочення"
+
+#: data/resources/shortcuts-dialog.ui:33
+msgctxt "shortcut dialog"
+msgid "Close Window"
+msgstr "Закрити вікно"
+
+#: src/widgets/custom_text_dialog.blp:56
+msgid "Insert custom text…"
+msgstr "Вставте власний текст..."
+
+#: src/widgets/custom_text_dialog.blp:92
+msgid "_Save"
+msgstr "_Зберегти"
+
+#: src/widgets/results_view.blp:53
+msgid "New Personal Best for Configuration"
+msgstr "Новий особистий рекорд по конфігурації"
+
+#: src/widgets/results_view.blp:64
+msgid "Words per Minute"
+msgstr "Слів за хвилину"
+
+#: src/widgets/results_view.blp:85
+msgid "Accuracy"
+msgstr "Точність"
+
+#: src/widgets/results_view.blp:101 src/widgets/window.blp:167
+msgid "Test Type"
+msgstr "Тип тесту"
+
+#: src/widgets/results_view.blp:114 src/widgets/window.blp:175
+msgid "Test Duration"
+msgstr "Тривалість тесту"
+
+#: src/widgets/results_view.rs:165
+#, rust-format
+msgid "{}%"
+msgstr "{}%"
+
+#: src/widgets/results_view.rs:171 src/widgets/window.blp:169
+msgid "Custom"
+msgstr "Власний"
+
+#: src/widgets/results_view.rs:173 src/widgets/window.blp:169
+msgid "Simple"
+msgstr "Простий"
+
+#: src/widgets/results_view.rs:174 src/widgets/window.blp:169
+msgid "Advanced"
+msgstr "Розширений"
+
+#. Translators: The `{}` blocks will be replaced with the number of minutes
+#. and seconds. Do not translate them!
+#: src/widgets/results_view.rs:200
+#, rust-format
+msgid "{}m {}s"
+msgstr "{}хв {}сек"
+
+#. Translators: The `{}` block will be replaced with the number of minutes.
+#. Do not translate it!
+#: src/widgets/results_view.rs:204
+#, rust-format
+msgid "{} minute"
+msgid_plural "{} minutes"
+msgstr[0] "{} хвилина"
+msgstr[1] "{} хвилини"
+msgstr[2] "{} хвилин"
+msgstr[3] "{} хвилина"
+
+#. Translators: The `{}` block will be replaced with the number of seconds.
+#. Do not translate it!
+#: src/widgets/results_view.rs:208
+#, rust-format
+msgid "{} second"
+msgid_plural "{} seconds"
+msgstr[0] "{} секунда"
+msgstr[1] "{} секунди"
+msgstr[2] "{} секунд"
+msgstr[3] "{} секунда"
+
+#: src/widgets/text_language_dialog.blp:40
+#: src/widgets/text_language_dialog.blp:180
+#: src/widgets/text_language_dialog.blp:209
+msgid "Add Language"
+msgstr "Додати мову"
+
+#: src/widgets/text_language_dialog.blp:70
+#: src/widgets/text_language_dialog.blp:74
+msgid "Search languages…"
+msgstr "Пошук мов..."
+
+#. Translators: Recent languages in text languages list
+#: src/widgets/text_language_dialog.blp:98
+msgid "Recent"
+msgstr "Нещодавні"
+
+#. Translators: Other languages in text languages list
+#: src/widgets/text_language_dialog.blp:103
+msgid "Other"
+msgstr "Інші"
+
+#: src/widgets/text_language_dialog.blp:123
+msgid "Search Results"
+msgstr "Результати пошуку"
+
+#: src/widgets/text_language_dialog.blp:159
+msgid "No Matches"
+msgstr "Нічого не знайдено"
+
+#: src/widgets/text_language_dialog.blp:167
+msgid "Try a different search"
+msgstr "Спробуйте інший пошук"
+
+#: src/widgets/text_language_dialog.blp:218
+msgid ""
+"You can help add a new text language to Keypunch by submitting a language "
+"request on GitHub. A GitHub account and some language knowledge is required."
+msgstr ""
+"Ви можете допомогти додати до Keypunch нову мову тексту, створивши на GitHub "
+"запит на додавання мови. Для цього потрібен обліковий запис GitHub і деякі "
+"знання мови."
+
+#: src/widgets/text_language_dialog.blp:233
+msgid "_Create Request"
+msgstr "_Надіслати запит"
+
+#: src/widgets/text_view.blp:28
+msgid "Text View"
+msgstr "Текстовий вигляд"
+
+#: src/widgets/window.blp:150
+msgid "Restart"
+msgstr "Перезапустити"
+
+#: src/widgets/window.blp:178
+msgid "15 seconds"
+msgstr "15 секунд"
+
+#: src/widgets/window.blp:179
+msgid "30 seconds"
+msgstr "30 секунд"
+
+#: src/widgets/window.blp:180
+msgid "1 minute"
+msgstr "1 хвилина"
+
+#: src/widgets/window.blp:181
+msgid "5 minutes"
+msgstr "5 хвилин"
+
+#: src/widgets/window.blp:182
+msgid "10 minutes"
+msgstr "10 хвилин"
+
+#: src/widgets/window.blp:191
+msgid "_Edit Text"
+msgstr "_Редагувати текст"
+
+#: src/widgets/window.blp:220
+msgid "Main Menu"
+msgstr "Головне меню"
+
+#: src/widgets/window.blp:238
+msgid "Just Start Typing"
+msgstr "Просто почніть друкувати"
+
+#. Translators: "Entry" here is the act of entering text
+#: src/widgets/window.blp:247
+msgid "_Enable Entry"
+msgstr "_Увімкнути введення"
+
+#: src/widgets/window.blp:273
+msgid "Results"
+msgstr "Результати"
+
+#: src/widgets/window.blp:298 src/widgets/window.blp:334
+msgid "_Continue"
+msgstr "_Далі"
+
+#: src/widgets/window.blp:325
+msgid "Test Cancelled"
+msgstr "Тест скасовано"
+
+#: src/widgets/window.blp:326
+msgid ""
+"The test has been cancelled due to an excessive amount of invalid "
+"keystrokes. This will not affect your typing statistics."
+msgstr ""
+"Тесту скасовано через надмірну кількість некоректних натискань клавіш. Це не "
+"вплине на вашу статистику друку."
+
+#: src/widgets/window.blp:368
+msgid "Text _Language"
+msgstr "_Мова тексту"
+
+#: src/widgets/window.blp:373
+msgid "_Keyboard Shortcuts"
+msgstr "_Клавіатурні скорочення"
+
+#: src/widgets/window.blp:378
+msgid "_About Keypunch"
+msgstr "_Про Keypunch"
+
+#: src/widgets/window.rs:195
+msgid "Donate"
+msgstr "Підтримати фінансово"
+
+#: src/widgets/window.rs:198
+msgid "Orthography by"
+msgstr "Правопис від"
+
+#. Translators: Replace "translator-credits" with your names, one name per line
+#: src/widgets/window.rs:216
+msgid "translator-credits"
+msgstr "Yevhen Popok"
+
+#: src/widgets/window.rs:221
+msgid "Special thanks to"
+msgstr "Окрема подяка"
+
+#. Translators: Metainfo for the app Fretboard. <https://github.com/bragefuglseth/fretboard>
+#: src/widgets/window.rs:228
+msgid "Fretboard"
+msgstr "Fretboard"
+
+#. Translators: Metainfo for the app Fretboard. <https://github.com/bragefuglseth/fretboard>
+#: src/widgets/window.rs:230
+msgid "Look up guitar chords"
+msgstr "Шукайте акорди для гітари"
+
+#. Translators: This is shown as a warning by GNOME Shell before logging out or shutting off the system in the middle of a typing test, alongside Keypunch's name and icon
+#: src/widgets/window/typing_test.rs:336
+msgid "Ongoing typing test"
+msgstr "На черзі перевірка навичок з друку"
+
+#. Translators: The format of the timer. The first `{}` block will be replaced
+#. with the minutes passed, and the second one will be replaced with the seconds
+#. passed. Do not translate the `{}` blocks. Note that the `∶` sign is a special
+#. Unicode character; if your language doesn't use something completely different,
+#. you should probably copy and paste it from the original string.
+#: src/widgets/window/typing_test.rs:607 src/widgets/window/typing_test.rs:609
+#, rust-format
+msgid "{}∶{}"
+msgstr "{}∶{}"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Text Language"
+#~ msgstr "Мова тексту"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Quit"
+#~ msgstr "Вийти"
+
+#~ msgid "Frustration Relief"
+#~ msgstr "Відпочинок від зневіри"
+
+#~ msgid "Frustration Detected"
+#~ msgstr "Виявлено зневіру"
+
+#~ msgid ""
+#~ "You learn faster in a calm state of mind. Consider taking a break. The "
+#~ "test has been cancelled, and will not affect your typing statistics."
+#~ msgstr ""
+#~ "Навчання відбувається швидше, якщо ви спокійні. Зробіть перерву. Тест "
+#~ "було скасовано, він не вплине на вашу статистику."
+
+#~ msgid "{} ⁄ {}"
+#~ msgstr "{} ⁄ {}"
+
+#~ msgid "Changes discarded"
+#~ msgstr "Зміни відхилено"
+
+#~ msgid "Restore"
+#~ msgstr "Відновити"

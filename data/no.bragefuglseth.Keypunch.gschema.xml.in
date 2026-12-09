@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="keypunch">
+  <enum id="@APP_ID@.SessionType">
+    <value nick="Simple" value="0" />
+    <value nick="Advanced" value="1" />
+    <value nick="Custom" value="2" />
+  </enum>
+
+  <enum id="@APP_ID@.SessionDuration">
+    <value nick="Sec15" value="0" />
+    <value nick="Sec30" value="1" />
+    <value nick="Min1" value="2" />
+    <value nick="Min5" value="3" />
+    <value nick="Min10" value="4" />
+    <value nick="Min15" value="5" />
+    <value nick="Min20" value="6" />
+    <value nick="Min25" value="7" />
+    <value nick="Min30" value="8" />
+  </enum>
+
+	<schema id="@APP_ID@" path="@BASE_PATH@">
+	  <key name="window-width" type="i">
+	    <default>900</default>
+	    <summary>Window Width</summary>
+	  </key>
+	  <key name="window-height" type="i">
+	    <default>450</default>
+	    <summary>Window Height</summary>
+	  </key>
+	  <key name="window-maximized" type="b">
+	    <default>false</default>
+	    <summary>Window Maximization</summary>
+	  </key>
+	  <key name="session-type" enum = "@APP_ID@.SessionType">
+	    <default>"Simple"</default>
+	    <summary>Session Type</summary>
+	  </key>
+	  <key name="session-duration" enum="@APP_ID@.SessionDuration">
+	    <default>"Sec30"</default>
+	    <summary>Session Duration</summary>
+	    <description>The duration of time-based sessions</description>
+	  </key>
+	  <key name="text-language" type="s">
+	    <!-- Translators: Insert the language code of your language here, for example "nb" for Norwegian Bokmaal. Do not remove the quotation marks. It's doesn't matter if there isn't a word list for the language in `data/word_lists` right now, the app will fall back to English in that case and start using the list if it becomes available in the future. -->
+	    <default l10n="messages">"en"</default>
+	    <summary>Text Language</summary>
+	    <description>The code of the language used for automatically generated text</description>
+	  </key>
+	  <key name="recent-languages" type="as">
+	    <default>[]</default>
+	    <summary>Recent Languages</summary>
+	    <description>Languages shown in the list of recent ones in the text language dialog</description>
+	  </key>
+	  <key name="custom-text" type="s">
+	    <!-- Translators: This is the default text for custom typing sessions. Do not translate it literally, and do not remove the quotation marks. Replace it with an appropriate "sample sentence" from your language instead. The original text is an English pangram, so you can e.g. find a pangram in your language: https://clagnut.com/blog/2380 -->
+	    <default l10n="messages" >"The quick brown fox jumps over the lazy dog."</default>
+	    <summary>Custom Text</summary>
+	    <description>Text displayed when “Custom” is chosen from the session menu</description>
+	  </key>
+	  <key name="color-scheme" type="s">
+    <default>"system"</default>
+    <choices>
+      <choice value="system" />
+      <choice value="light" />
+      <choice value="dark" />
+    </choices>
+    <summary>Color Scheme</summary>
+    <description>Whether to follow the system appearance or always use the light or dark theme</description>
+  </key>
+  <key name="shortcut-text-language" type="s">
+    <default>"&lt;primary&gt;comma"</default>
+    <summary>Text Language Shortcut</summary>
+  </key>
+  <key name="shortcut-cancel-test" type="s">
+    <default>"Escape"</default>
+    <summary>Cancel Test Shortcut</summary>
+  </key>
+  <key name="shortcut-close-window" type="s">
+    <default>"&lt;primary&gt;w"</default>
+    <summary>Close Window Shortcut</summary>
+  </key>
+  <key name="shortcut-quit" type="s">
+    <default>"&lt;primary&gt;q"</default>
+    <summary>Quit Shortcut</summary>
+  </key>
+  <key name="personal-best" type="a(sssu)">
+	    <default>[]</default>
+	    <summary>Personal Best</summary>
+	    <description>The current highest amount of WPM received for each session type / duration and language</description>
+	  </key>
+	</schema>
+</schemalist>

@@ -1,0 +1,453 @@
+# Slovenian translation for Keypunch.
+# Copyright (C) 2025 Keypunch's COPYRIGHT HOLDER
+# This file is distributed under the same license as the Keypunch package.
+#
+# Martin <miles@filmsi.net>,  2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Keypunch main\n"
+"Report-Msgid-Bugs-To: https://github.com/bragefuglseth/keypunch/issues\n"
+"POT-Creation-Date: 2026-06-30 23:18+0000\n"
+"PO-Revision-Date: 2026-07-01 19:11+0200\n"
+"Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
+"Language-Team: Slovenian <Slovenian>\n"
+"Language: sl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || "
+"n%100==4 ? 3 : 0) ;\n"
+"X-Generator: Poedit 3.8\n"
+
+#: data/dev.bragefuglseth.Keypunch.desktop.in.in:2
+#: data/dev.bragefuglseth.Keypunch.metainfo.xml.in.in:7
+#: src/widgets/window.blp:24
+msgid "Keypunch"
+msgstr "Tipkarica"
+
+#: data/dev.bragefuglseth.Keypunch.desktop.in.in:3
+#: data/dev.bragefuglseth.Keypunch.metainfo.xml.in.in:8
+msgid "Practice your typing skills"
+msgstr "Vadite svoje tipkanje"
+
+#: data/dev.bragefuglseth.Keypunch.desktop.in.in:9
+msgid ""
+"typing;trainer;touch typing;keyboard;speed;wpm;words per "
+"minute;accuracy;test;"
+msgstr ""
+"tipkanje;trener;vaditelj;vadnica;tipkanje na "
+"dotik;tipkovnica;hitrost;wpm;bnm;besede na minuto;besed na "
+"minuto;natančnost;preizkus;"
+
+#: data/dev.bragefuglseth.Keypunch.metainfo.xml.in.in:13
+msgid ""
+"There is no doubt that typing on a keyboard is an essential skill in the "
+"digital age. Typing fast and accurately gives you more opportunities, more "
+"time for what matters to you, and a sense of self-accomplishment."
+msgstr ""
+"Nobenega dvoma ni, da je tipkanje bistvena veščina v digitalni dobi. Hitro "
+"in natančno tipkanje vam daje več priložnosti, več časa za tisto, kar vam je "
+"pomembno, in občutek samouresničitve."
+
+#: data/dev.bragefuglseth.Keypunch.metainfo.xml.in.in:18
+msgid ""
+"Keypunch lets you practice typing. Thanks to fast-paced sessions with "
+"instant feedback afterwards and a plethora of available languages, you might "
+"even have a little fun doing so. With determination, proper technique and "
+"some time, you will observe a noticeable increase in both the speed and the "
+"accuracy of which your thoughts and ideas are put into words on the screen."
+msgstr ""
+"Tipkarica vam omogoča vadbo tipkanja. Zahvaljujoč hitrim sejam s takojšnjimi "
+"povratnimi informacijami in številnim razpoložljivim jezikom se boste morda "
+"celo malo zabavali. Z odločnostjo, pravilno tehniko in nekaj časa boste "
+"opazili opazno povečanje hitrosti in natančnosti, ko se vaše misli in ideje "
+"izražajo v besedah na zaslonu."
+
+#: data/dev.bragefuglseth.Keypunch.metainfo.xml.in.in:25
+msgid ""
+"If you are already a racer at typing, Keypunch still has something for you. "
+"Try practicing with numbers and punctuation, or choose your own text to type "
+"out as fast as you can."
+msgstr ""
+"Če ste že hitrih prstov pri tipkanju, ima Tipkarica še vedno nekaj za vas. "
+"Poskusite vaditi s številkami in ločili ali pa izberite svoje besedilo, ki "
+"ga boste natipkali čim hitreje."
+
+#: data/dev.bragefuglseth.Keypunch.metainfo.xml.in.in:30
+msgid "Get ready to accelerate your typing!"
+msgstr "Pripravite se na pospešitev tipkanja!"
+
+#: data/dev.bragefuglseth.Keypunch.metainfo.xml.in.in:33
+msgid ""
+"Keypunch is proudly part of GNOME Circle, an initiative that champions the "
+"great software that is available for the GNOME platform. For more "
+"information, visit the GNOME Circle website."
+msgstr ""
+"Tipkarica je ponosen del GNOME Circle, pobude, ki zagovarja odlično "
+"programsko opremo, ki je na voljo za platformo GNOME. Za več informacij "
+"obiščite spletno mesto GNOME Circle."
+
+#: data/dev.bragefuglseth.Keypunch.metainfo.xml.in.in:39
+msgid "In the middle of a session"
+msgstr "Sredi seje"
+
+#: data/dev.bragefuglseth.Keypunch.metainfo.xml.in.in:43
+msgid "Ready for typing"
+msgstr "Pripravljeno za tipkanje"
+
+#: data/dev.bragefuglseth.Keypunch.metainfo.xml.in.in:47
+msgid "Session results"
+msgstr "Rezultati seje"
+
+#: data/dev.bragefuglseth.Keypunch.metainfo.xml.in.in:51
+msgid "Language selection"
+msgstr "Izbira jezika"
+
+#: data/dev.bragefuglseth.Keypunch.metainfo.xml.in.in:55
+msgid "Custom text entry"
+msgstr "Vnos besedila po meri"
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:20
+msgid "Window Width"
+msgstr "Širina okna"
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:24
+msgid "Window Height"
+msgstr "Višina okna"
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:28
+msgid "Window Maximization"
+msgstr "Povečanje okna"
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:32
+msgid "Session Type"
+msgstr "Vrsta seje"
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:36
+msgid "Session Duration"
+msgstr "Trajanje seje"
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:37
+msgid "The duration of time-based sessions"
+msgstr "Trajanje časovno omejenih sej"
+
+#. Translators: Insert the language code of your language here, for example "nb" for Norwegian Bokmaal. Do not remove the quotation marks. It's doesn't matter if there isn't a word list for the language in `data/word_lists` right now, the app will fall back to English in that case and start using the list if it becomes available in the future.
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:41
+msgid "\"en\""
+msgstr "\"sl\""
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:42
+#: src/widgets/results_view.blp:127 src/widgets/text_language_dialog.blp:24
+#: src/widgets/text_language_dialog.blp:32
+#: src/widgets/text_language_dialog.blp:58
+msgid "Text Language"
+msgstr "Jezik besedila"
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:43
+msgid "The code of the language used for automatically generated text"
+msgstr "Koda jezika, ki se uporablja za samodejno ustvarjeno besedilo"
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:47
+msgid "Recent Languages"
+msgstr "Nedavni jeziki"
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:48
+msgid "Languages shown in the list of recent ones in the text language dialog"
+msgstr ""
+"Jeziki, prikazani na seznamu nedavnih jezikov v pogovornem oknu jezika "
+"besedila"
+
+#. Translators: This is the default text for custom typing sessions. Do not translate it literally, and do not remove the quotation marks. Replace it with an appropriate "sample sentence" from your language instead. The original text is an English pangram, so you can e.g. find a pangram in your language: https://clagnut.com/blog/2380
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:52
+msgid "\"The quick brown fox jumps over the lazy dog.\""
+msgstr "»Šerif bo za vajo spet skuhal domače žgance.«"
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:53
+#: src/widgets/custom_text_dialog.blp:24 src/widgets/custom_text_dialog.blp:45
+msgid "Custom Text"
+msgstr "Besedilo po meri"
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:54
+msgid "Text displayed when “Custom” is chosen from the session menu"
+msgstr "Besedilo, ki se prikaže, ko je v meniju seje izbrana možnost »Po meri«"
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:58
+msgid "Personal Best"
+msgstr "Osebni rekord"
+
+#: data/dev.bragefuglseth.Keypunch.gschema.xml:59
+msgid ""
+"The current highest amount of WPM received for each session type / duration "
+"and language"
+msgstr ""
+"Trenutna najvišja količina BNM (WPM), prejeta za vsako vrsto seje / trajanje "
+"in jezik"
+
+#: data/resources/shortcuts-dialog.ui:6
+msgctxt "shortcut dialog"
+msgid "General"
+msgstr "Splošno"
+
+#: data/resources/shortcuts-dialog.ui:9
+msgctxt "shortcut dialog"
+msgid "Open Menu"
+msgstr "Odpre meni"
+
+#: data/resources/shortcuts-dialog.ui:15 data/resources/shortcuts-dialog.ui:39
+msgctxt "shortcut dialog"
+msgid "Text Language"
+msgstr "Jezik besedila"
+
+#: data/resources/shortcuts-dialog.ui:21
+msgctxt "shortcut dialog"
+msgid "Cancel Test"
+msgstr "Prekliči preizkus"
+
+#: data/resources/shortcuts-dialog.ui:27
+msgctxt "shortcut dialog"
+msgid "Keyboard Shortcuts"
+msgstr "Tipkovne bližnjice"
+
+#: data/resources/shortcuts-dialog.ui:33
+msgctxt "shortcut dialog"
+msgid "Close Window"
+msgstr "Zapre okno"
+
+#: src/widgets/custom_text_dialog.blp:56
+msgid "Insert custom text…"
+msgstr "Vstavi besedilo po meri ..."
+
+#: src/widgets/custom_text_dialog.blp:92
+msgid "_Save"
+msgstr "_Shrani"
+
+#: src/widgets/results_view.blp:53
+msgid "New Personal Best for Configuration"
+msgstr "Nov osebni rekord za prilagoditev"
+
+#: src/widgets/results_view.blp:64
+msgid "Words per Minute"
+msgstr "Besed na minuto"
+
+#: src/widgets/results_view.blp:85
+msgid "Accuracy"
+msgstr "Natančnost"
+
+#: src/widgets/results_view.blp:101 src/widgets/window.blp:167
+msgid "Test Type"
+msgstr "Vrsta preskusa"
+
+#: src/widgets/results_view.blp:114 src/widgets/window.blp:175
+msgid "Test Duration"
+msgstr "Trajanje preskusa"
+
+#: src/widgets/results_view.rs:165
+#, rust-format
+msgid "{}%"
+msgstr "{} %"
+
+#: src/widgets/results_view.rs:171 src/widgets/window.blp:169
+msgid "Custom"
+msgstr "Po meri"
+
+#: src/widgets/results_view.rs:173 src/widgets/window.blp:169
+msgid "Simple"
+msgstr "Enostavno"
+
+#: src/widgets/results_view.rs:174 src/widgets/window.blp:169
+msgid "Advanced"
+msgstr "Napredno"
+
+#. Translators: The `{}` blocks will be replaced with the number of minutes
+#. and seconds. Do not translate them!
+#: src/widgets/results_view.rs:200
+#, rust-format
+msgid "{}m {}s"
+msgstr "{} min {} s"
+
+#. Translators: The `{}` block will be replaced with the number of minutes.
+#. Do not translate it!
+#: src/widgets/results_view.rs:204
+#, rust-format
+msgid "{} minute"
+msgid_plural "{} minutes"
+msgstr[0] "{} minut"
+msgstr[1] "{} minuta"
+msgstr[2] "{} minuti"
+msgstr[3] "{} minute"
+
+#. Translators: The `{}` block will be replaced with the number of seconds.
+#. Do not translate it!
+#: src/widgets/results_view.rs:208
+#, rust-format
+msgid "{} second"
+msgid_plural "{} seconds"
+msgstr[0] "{} s"
+msgstr[1] "{} s"
+msgstr[2] "{} s"
+msgstr[3] "{} s"
+
+#: src/widgets/text_language_dialog.blp:40
+#: src/widgets/text_language_dialog.blp:180
+#: src/widgets/text_language_dialog.blp:209
+msgid "Add Language"
+msgstr "Dodaj jezik"
+
+#: src/widgets/text_language_dialog.blp:70
+#: src/widgets/text_language_dialog.blp:74
+msgid "Search languages…"
+msgstr "Išči jezike ..."
+
+#. Translators: Recent languages in text languages list
+#: src/widgets/text_language_dialog.blp:98
+msgid "Recent"
+msgstr "Nedavno"
+
+#. Translators: Other languages in text languages list
+#: src/widgets/text_language_dialog.blp:103
+msgid "Other"
+msgstr "Drugo"
+
+#: src/widgets/text_language_dialog.blp:123
+msgid "Search Results"
+msgstr "Zadetki iskanja"
+
+#: src/widgets/text_language_dialog.blp:159
+msgid "No Matches"
+msgstr "Ni zadetkov"
+
+#: src/widgets/text_language_dialog.blp:167
+msgid "Try a different search"
+msgstr "Poskusite z drugačnim iskalnim nizom"
+
+#: src/widgets/text_language_dialog.blp:218
+msgid ""
+"You can help add a new text language to Keypunch by submitting a language "
+"request on GitHub. A GitHub account and some language knowledge is required."
+msgstr ""
+"Nov jezik besedila lahko dodate v Tipkarico tako, da pošljete jezikovno "
+"zahtevo na GitHub. Potrebujete račun GitHub in nekaj jezikovnega znanja."
+
+#: src/widgets/text_language_dialog.blp:233
+msgid "_Create Request"
+msgstr "_Ustvari zahtevo"
+
+#: src/widgets/text_view.blp:28
+msgid "Text View"
+msgstr "Pogled besedila"
+
+#: src/widgets/window.blp:150
+msgid "Restart"
+msgstr "Ponovno zaženi"
+
+#: src/widgets/window.blp:178
+msgid "15 seconds"
+msgstr "15 sekund"
+
+#: src/widgets/window.blp:179
+msgid "30 seconds"
+msgstr "30 sekund"
+
+#: src/widgets/window.blp:180
+msgid "1 minute"
+msgstr "1 minuta"
+
+#: src/widgets/window.blp:181
+msgid "5 minutes"
+msgstr "5 minut"
+
+#: src/widgets/window.blp:182
+msgid "10 minutes"
+msgstr "10 minut"
+
+#: src/widgets/window.blp:191
+msgid "_Edit Text"
+msgstr "_Uredi besedilo"
+
+#: src/widgets/window.blp:220
+msgid "Main Menu"
+msgstr "Glavni meni"
+
+#: src/widgets/window.blp:238
+msgid "Just Start Typing"
+msgstr "Samo začnite tipkati"
+
+#. Translators: "Entry" here is the act of entering text
+#: src/widgets/window.blp:247
+msgid "_Enable Entry"
+msgstr "_Omogoči vnos"
+
+#: src/widgets/window.blp:273
+msgid "Results"
+msgstr "Rezultati"
+
+#: src/widgets/window.blp:298 src/widgets/window.blp:334
+msgid "_Continue"
+msgstr "N_adaljuj"
+
+#: src/widgets/window.blp:325
+msgid "Test Cancelled"
+msgstr "Preizkus preklican"
+
+#: src/widgets/window.blp:326
+msgid ""
+"The test has been cancelled due to an excessive amount of invalid "
+"keystrokes. This will not affect your typing statistics."
+msgstr ""
+"Preizkus je bil preklican zaradi prekomerne količine neveljavnih pritiskov "
+"tipk. To ne bo vplivalo na vašo statistiko tipkanja."
+
+#: src/widgets/window.blp:368
+msgid "Text _Language"
+msgstr "_Jezik besedila"
+
+#: src/widgets/window.blp:373
+msgid "_Keyboard Shortcuts"
+msgstr "_Tipkovne bližnjice‫"
+
+#: src/widgets/window.blp:378
+msgid "_About Keypunch"
+msgstr "_O programu Tipkarica"
+
+#: src/widgets/window.rs:195
+msgid "Donate"
+msgstr "Doniraj"
+
+#: src/widgets/window.rs:198
+msgid "Orthography by"
+msgstr "Pravopis"
+
+#. Translators: Replace "translator-credits" with your names, one name per line
+#: src/widgets/window.rs:216
+msgid "translator-credits"
+msgstr "Martin Srebotnjak <miles@filmsi.net>"
+
+#: src/widgets/window.rs:221
+msgid "Special thanks to"
+msgstr "Posebna zahvala"
+
+#. Translators: Metainfo for the app Fretboard. <https://github.com/bragefuglseth/fretboard>
+#: src/widgets/window.rs:228
+msgid "Fretboard"
+msgstr "Ubiralka"
+
+#. Translators: Metainfo for the app Fretboard. <https://github.com/bragefuglseth/fretboard>
+#: src/widgets/window.rs:230
+msgid "Look up guitar chords"
+msgstr "Poiščite kitarske akorde"
+
+#. Translators: This is shown as a warning by GNOME Shell before logging out or shutting off the system in the middle of a typing test, alongside Keypunch's name and icon
+#: src/widgets/window/typing_test.rs:336
+msgid "Ongoing typing test"
+msgstr "Preizkus tipkanja v teku"
+
+#. Translators: The format of the timer. The first `{}` block will be replaced
+#. with the minutes passed, and the second one will be replaced with the seconds
+#. passed. Do not translate the `{}` blocks. Note that the `∶` sign is a special
+#. Unicode character; if your language doesn't use something completely different,
+#. you should probably copy and paste it from the original string.
+#: src/widgets/window/typing_test.rs:607 src/widgets/window/typing_test.rs:609
+#, rust-format
+msgid "{}∶{}"
+msgstr "{}∶{}"

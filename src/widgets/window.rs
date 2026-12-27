@@ -168,6 +168,8 @@ mod imp {
     fn position_easter_egg_at_bottom(about: &adw::AboutDialog, comments: &str) {
         if let Some(label) = find_label_by_text(about.upcast_ref(), comments) {
             label.set_valign(gtk::Align::End);
+            label.set_xalign(0.5);
+            label.set_justify(gtk::Justification::Center);
             label.set_vexpand(true);
             label.set_margin_top(24);
             label.set_margin_bottom(12);

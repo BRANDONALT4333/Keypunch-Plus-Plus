@@ -545,9 +545,14 @@ impl imp::KpWindow {
             return;
         };
 
+        let previous_text = self.text_view.original_text();
         let new_chunk = match difficulty {
-            GeneratedTestDifficulty::Simple => text_generation::simple(language),
-            GeneratedTestDifficulty::Advanced => text_generation::advanced(language),
+            GeneratedTestDifficulty::Simple => {
+                text_generation::simple_with_previous(language, &previous_text)
+            }
+            GeneratedTestDifficulty::Advanced => {
+                text_generation::advanced_with_previous(language, &previous_text)
+            }
         };
         self.text_view.push_original_text(&new_chunk);
     }

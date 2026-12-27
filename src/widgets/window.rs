@@ -190,10 +190,20 @@ mod imp {
                 Some("7.0"),
             );
 
+            about.set_application_icon(APP_ID);
             about.set_application_name(&gettext("Keypunch++"));
+            about.set_developer_name("Brage Fuglseth\nEclipseGMD");
             about.set_developers(&["Brage Fuglseth https://bragefuglseth.no"]);
+            about.set_comments(&gettext(
+                "What are you doing here, get back to typing!! D:<",
+            ));
 
             about.add_link(&gettext("Donate"), "https://bragefuglseth.no/donate.html");
+
+            about.add_credit_section(
+                Some(&gettext("Forked by")),
+                &["EclipseGMD https://github.com/BRANDONALT4333"],
+            );
 
             about.add_credit_section(
                 Some(&gettext("Orthography by")),
@@ -221,14 +231,6 @@ mod imp {
             about.add_acknowledgement_section(
                 Some(&gettext("Special thanks to")),
                 &["Sophie Herold https://www.patreon.com/sophieh"],
-            );
-
-            about.add_other_app(
-                "no.bragefuglseth.Fretboard",
-                // Translators: Metainfo for the app Fretboard. <https://github.com/bragefuglseth/fretboard>
-                &gettext("Fretboard"),
-                // Translators: Metainfo for the app Fretboard. <https://github.com/bragefuglseth/fretboard>
-                &gettext("Look up guitar chords"),
             );
 
             about.connect_closed(glib::clone!(

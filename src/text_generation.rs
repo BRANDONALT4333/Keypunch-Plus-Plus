@@ -191,26 +191,46 @@ const BANGLA_NUMERALS: &'static Numerals = &["০", "১", "২", "৩", "৪", 
 
 // Only lowercase letters, no punctuation or numbers
 pub fn simple(language: Language) -> String {
+    simple_with_previous_words(language, &[])
+}
+
+// Generates a chunk that does not repeat the final words of an existing test.
+pub fn simple_with_previous(language: Language, previous_text: &str) -> String {
+    simple_with_previous_words(language, &trailing_words(previous_text))
+}
+
+fn simple_with_previous_words(language: Language, previous_words: &[String]) -> String {
     match language {
         // Add special cases here if relevant
-        _ => simple_generic(&language.to_string(), " "),
+        _ => simple_generic(&language.to_string(), " ", previous_words),
     }
 }
 
 // Some capitalized letters, punctuation and numbers
 pub fn advanced(language: Language) -> String {
+    advanced_with_previous_words(language, &[])
+}
+
+// Generates a chunk that does not repeat the final words of an existing test.
+pub fn advanced_with_previous(language: Language, previous_text: &str) -> String {
+    advanced_with_previous_words(language, &trailing_words(previous_text))
+}
+
+fn advanced_with_previous_words(language: Language, previous_words: &[String]) -> String {
     match language {
         Language::Cpp | Language::JavaScript | Language::Rust => advanced_programming(
             &language.to_string(),
             " ",
             PROGRAMMING_PUNCTUATION_C_LIKE,
             WESTERN_ARABIC_NUMERALS,
+            previous_words,
         ),
         Language::Python => advanced_programming(
             &language.to_string(),
             " ",
             PROGRAMMING_PUNCTUATION_PYTHON,
             WESTERN_ARABIC_NUMERALS,
+            previous_words,
         ),
         // Add special cases here if relevant
         // Arabic has its own set of punctuation and a couple of words with vowel markers
@@ -228,6 +248,7 @@ pub fn advanced(language: Language) -> String {
                 Punctuation::wrapping("(", ")", false, 0.1),
             ],
             WESTERN_ARABIC_NUMERALS,
+            previous_words,
         ),
         // Bulgarians and Romanians have a pretty strong culture of using „ and “ over " and ".
         // See <https://github.com/bragefuglseth/keypunch/issues/41> and
@@ -246,6 +267,7 @@ pub fn advanced(language: Language) -> String {
                 Punctuation::wrapping("(", ")", false, 0.1),
             ],
             WESTERN_ARABIC_NUMERALS,
+            previous_words,
         ),
         // See <https://github.com/bragefuglseth/keypunch/issues/58>. The quotation is
         // slightly different from above.
@@ -263,6 +285,7 @@ pub fn advanced(language: Language) -> String {
                 Punctuation::wrapping("(", ")", false, 0.1),
             ],
             WESTERN_ARABIC_NUMERALS,
+            previous_words,
         ),
         // The French language has a space before certain punctuation marks, and keyboard layouts
         // that allow for typing guillemet quotation marks easily.
@@ -273,6 +296,10 @@ pub fn advanced(language: Language) -> String {
             &[
                 Punctuation::suffix(".", true, 0.6),
                 Punctuation::suffix(",", false, 1.0),
+                Punctuation::suffix(";", false, 0.1),
+                Punctuation::suffix(":", false, 0.2),
+                Punctuation::suffix("!", true, 0.3),
+                Punctuation::suffix("?", true, 0.3),
                 Punctuation::suffix("\u{202F};", false, 0.1),
                 Punctuation::suffix("\u{202F}:", false, 0.2),
                 Punctuation::suffix("\u{202F}!", true, 0.3),
@@ -281,6 +308,7 @@ pub fn advanced(language: Language) -> String {
                 Punctuation::wrapping("(", ")", false, 0.1),
             ],
             WESTERN_ARABIC_NUMERALS,
+            previous_words,
         ),
         Language::Greek => advanced_generic(
             &language.to_string(),
@@ -296,6 +324,7 @@ pub fn advanced(language: Language) -> String {
                 Punctuation::wrapping("(", ")", false, 0.1),
             ],
             WESTERN_ARABIC_NUMERALS,
+            previous_words,
         ),
         // Hindi & Nepali use Devanagari punctuation
         Language::Bangla | Language::Hindi | Language::Nepali => advanced_generic(
@@ -316,6 +345,7 @@ pub fn advanced(language: Language) -> String {
             } else {
                 DEVANAGARI_NUMERALS
             },
+            previous_words,
         ),
         // Spanish has "wrapping" exclamation points and question marks
         Language::Spanish => advanced_generic(
@@ -332,6 +362,7 @@ pub fn advanced(language: Language) -> String {
                 Punctuation::wrapping("(", ")", false, 0.1),
             ],
             WESTERN_ARABIC_NUMERALS,
+            previous_words,
         ),
         // Portuguese has many words with accents and "ç",
         // so there is a different word_list for advanced mode with more words.
@@ -350,6 +381,7 @@ pub fn advanced(language: Language) -> String {
                 Punctuation::wrapping("(", ")", false, 0.1),
             ],
             WESTERN_ARABIC_NUMERALS,
+            previous_words,
         ),
 
         // Persian is similar to Arabic,
@@ -369,20 +401,22 @@ pub fn advanced(language: Language) -> String {
                 Punctuation::wrapping("(", ")", false, 0.1),
             ],
             PERSIAN_NUMERALS,
+            previous_words,
         ),
         _ => advanced_generic(
             &language.to_string(),
             " ",
             GENERIC_PUNCTUATION,
             WESTERN_ARABIC_NUMERALS,
+            previous_words,
         ),
     }
 }
 
 // Should work for most languages
-fn simple_generic(lang_code: &str, spacing: &str) -> String {
+fn simple_generic(lang_code: &str, spacing: &str, previous_words: &[String]) -> String {
     let mut rng = thread_rng();
-    let generated = random_words_from_lang_code(lang_code, &mut rng);
+    let generated = random_words_from_lang_code(lang_code, previous_words, &mut rng);
 
     generated.into_iter().map(|s| s + spacing).collect()
 }
@@ -393,10 +427,11 @@ fn advanced_generic(
     spacing: &str,
     punctuations: &[Punctuation],
     numerals: &Numerals,
+    previous_words: &[String],
 ) -> String {
     let mut rng = thread_rng();
 
-    let mut generated = random_words_from_lang_code(lang_code, &mut rng);
+    let mut generated = random_words_from_lang_code(lang_code, previous_words, &mut rng);
 
     // The very first letter in the chunk should always be capitalized
     if let Some(word) = generated.get_mut(0) {
@@ -404,12 +439,8 @@ fn advanced_generic(
     }
 
     // Swaps out some words with numbers
+    replace_words_with_numbers(&mut generated, previous_words, numerals, &mut rng);
     let len = generated.len();
-    for i in sample(&mut rng, len, len / 20) {
-        if let Some(word) = generated.get_mut(i) {
-            *word = random_number_weighted(&numerals, &mut rng);
-        }
-    }
 
     // Sample from the entire text except for the last word, since that gets punctuation
     // further down in the function
@@ -447,18 +478,15 @@ fn advanced_programming(
     spacing: &str,
     punctuations: &[Punctuation],
     numerals: &Numerals,
+    previous_words: &[String],
 ) -> String {
     let mut rng = thread_rng();
 
-    let mut generated = random_words_from_lang_code(lang_code, &mut rng);
+    let mut generated = random_words_from_lang_code(lang_code, previous_words, &mut rng);
 
     // Swaps out some words with numbers
+    replace_words_with_numbers(&mut generated, previous_words, numerals, &mut rng);
     let len = generated.len();
-    for i in sample(&mut rng, len, len / 20) {
-        if let Some(word) = generated.get_mut(i) {
-            *word = random_number_weighted(&numerals, &mut rng);
-        }
-    }
 
     for i in sample(&mut rng, len, len / 4) {
         if let Some(word) = generated.get_mut(i) {
@@ -494,7 +522,30 @@ fn words_from_lang_code(lang_code: &str) -> Vec<&'static str> {
     s.lines().filter(|line| !line.is_empty()).collect()
 }
 
-fn random_words_from_lang_code(lang_code: &str, rng: &mut ThreadRng) -> Vec<String> {
+fn first_word(text: &str) -> Option<String> {
+    text.unicode_words().next().map(|word| word.to_lowercase())
+}
+
+fn last_word(text: &str) -> Option<String> {
+    text.unicode_words().last().map(|word| word.to_lowercase())
+}
+
+fn trailing_words(text: &str) -> Vec<String> {
+    let words = text
+        .unicode_words()
+        .rev()
+        .take(2)
+        .map(|word| word.to_lowercase())
+        .collect::<Vec<_>>();
+
+    words.into_iter().rev().collect()
+}
+
+fn random_words_from_lang_code(
+    lang_code: &str,
+    previous_words: &[String],
+    rng: &mut ThreadRng,
+) -> Vec<String> {
     let word_list = words_from_lang_code(lang_code);
 
     let mut generated: Vec<String> = Vec::new();
@@ -503,18 +554,57 @@ fn random_words_from_lang_code(lang_code: &str, rng: &mut ThreadRng) -> Vec<Stri
             .choose(rng)
             .expect("word list contains at least 1 word");
 
-        let unique = if let Some(previous_words) = generated.last_chunk::<2>() {
-            previous_words.iter().all(|word| word != new_word)
-        } else {
-            true
-        };
+        // Include the previous chunk so the seam cannot introduce a repeated word.
+        let unique = generated
+            .iter()
+            .rev()
+            .chain(previous_words.iter().rev())
+            .take(2)
+            .all(|word| word.to_lowercase() != new_word.to_lowercase());
+        let previous = generated
+            .last()
+            .and_then(|entry| last_word(entry))
+            .or_else(|| previous_words.last().cloned());
+        let first_new_word = first_word(new_word);
+        let adjacent_duplicate = previous.is_some() && previous == first_new_word;
 
-        if unique {
+        if unique && !adjacent_duplicate {
             generated.push(new_word.to_string());
         }
     }
 
     generated
+}
+
+fn replace_words_with_numbers(
+    generated: &mut [String],
+    previous_words: &[String],
+    numerals: &Numerals,
+    rng: &mut ThreadRng,
+) {
+    let len = generated.len();
+    for i in sample(rng, len, len / 20) {
+        let previous = if i == 0 {
+            previous_words.last().cloned()
+        } else {
+            generated.get(i - 1).and_then(|entry| last_word(entry))
+        };
+        let next = generated.get(i + 1).and_then(|entry| first_word(entry));
+
+        // Removing a multiword entry must not join two identical neighboring words.
+        if previous.is_some() && previous == next {
+            continue;
+        }
+
+        loop {
+            let number = random_number_weighted(numerals, rng);
+
+            if previous.as_ref() != Some(&number) && next.as_ref() != Some(&number) {
+                generated[i] = number;
+                break;
+            }
+        }
+    }
 }
 
 fn insert_punctuation(word: &str, punctuation: Punctuation) -> String {
@@ -544,4 +634,73 @@ fn random_number_weighted(numerals: &Numerals, rng: &mut ThreadRng) -> String {
     }
 
     s
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use strum::IntoEnumIterator;
+
+    fn assert_no_adjacent_duplicate_words(text: &str) {
+        let mut previous: Option<String> = None;
+
+        for word in text.unicode_words().map(|word| word.to_lowercase()) {
+            assert_ne!(
+                previous.as_ref(),
+                Some(&word),
+                "adjacent duplicate word {word:?} in {text:?}"
+            );
+            previous = Some(word);
+        }
+    }
+
+    fn natural_languages() -> impl Iterator<Item = Language> {
+        Language::iter().filter(|language| {
+            !matches!(
+                language,
+                Language::Cpp | Language::JavaScript | Language::Python | Language::Rust
+            )
+        })
+    }
+
+    #[test]
+    fn simple_chunks_do_not_repeat_adjacent_words() {
+        for language in natural_languages() {
+            let mut previous_text = String::new();
+
+            for _ in 0..10 {
+                let chunk = if previous_text.is_empty() {
+                    simple(language)
+                } else {
+                    simple_with_previous(language, &previous_text)
+                };
+
+                assert_no_adjacent_duplicate_words(&format!("{previous_text}{chunk}"));
+                previous_text = chunk;
+            }
+        }
+    }
+
+    #[test]
+    fn advanced_chunks_do_not_repeat_adjacent_words() {
+        for language in natural_languages() {
+            let mut previous_text = String::new();
+
+            for _ in 0..10 {
+                let chunk = if previous_text.is_empty() {
+                    advanced(language)
+                } else {
+                    advanced_with_previous(language, &previous_text)
+                };
+
+                assert_no_adjacent_duplicate_words(&format!("{previous_text}{chunk}"));
+                previous_text = chunk;
+            }
+        }
+    }
+
+    #[test]
+    fn trailing_words_ignore_case_and_punctuation() {
+        assert_eq!(trailing_words("An example, MAKE."), ["example", "make"]);
+    }
 }

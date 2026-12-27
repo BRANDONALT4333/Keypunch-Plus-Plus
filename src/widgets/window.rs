@@ -62,9 +62,7 @@ mod imp {
         #[template_child]
         pub text_view: TemplateChild<KpTextView>,
         #[template_child]
-        pub bottom_stack: TemplateChild<gtk::Stack>,
-        #[template_child]
-        pub bottom_stack_empty: TemplateChild<adw::Bin>,
+        pub bottom_stack: TemplateChild<adw::Bin>,
         #[template_child]
         pub just_start_typing: TemplateChild<gtk::Label>,
         #[template_child]
@@ -80,7 +78,7 @@ mod imp {
 
         pub current_test: Cell<Option<TypingTest>>,
         pub show_cursor: Cell<bool>,
-        pub cursor_hidden_timestamp: Cell<u32>,
+        pub cursor_hidden_timestamp: Cell<Option<u32>>,
         pub last_unfocus_timestamp: Cell<Option<Instant>>,
         pub last_unfocus_event: RefCell<Option<glib::SourceId>>,
 
@@ -168,7 +166,7 @@ mod imp {
             let obj = self.obj();
             let width = obj.default_width();
             let height = obj.default_height();
-            let maximized = obj.is_maximized();
+            let maximized = settings.boolean("window-maximized");
 
             let app = self.obj().kp_application();
             let settings = app.settings();
@@ -194,9 +192,10 @@ mod imp {
             about.set_application_name(&gettext("Keypunch++"));
             about.set_developer_name("Brage Fuglseth\nEclipseGMD");
             about.set_developers(&["Brage Fuglseth https://bragefuglseth.no"]);
-            about.set_comments(&gettext(
+            // Details renders comments as Pango markup, so display "D:<" literally.
+            about.set_comments(&glib::markup_escape_text(&gettext(
                 "What are you doing here, get back to typing!! D:<",
-            ));
+            )));
 
             about.add_link(&gettext("Donate"), "https://bragefuglseth.no/donate.html");
 

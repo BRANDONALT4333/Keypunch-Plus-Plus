@@ -147,6 +147,43 @@ mod imp {
     impl ApplicationWindowImpl for KpWindow {}
     impl AdwApplicationWindowImpl for KpWindow {}
 
+    fn find_label_by_text(widget: &gtk::Widget, text: &str) -> Option<gtk::Label> {
+        if let Some(label) = widget.downcast_ref::<gtk::Label>() {
+            if label.label().as_str() == text {
+                return Some(label.clone());
+            }
+        }
+
+        let mut child = widget.first_child();
+        while let Some(widget) = child {
+            if let Some(label) = find_label_by_text(&widget, text) {
+                return Some(label);
+            }
+            child = widget.next_sibling();
+        }
+
+        None
+    }
+
+    fn position_easter_egg_at_bottom(about: &adw::AboutDialog, comments: &str) {
+        if let Some(label) = find_label_by_text(about.upcast_ref(), comments) {
+            label.set_valign(gtk::Align::End);
+            label.set_vexpand(true);
+            label.set_margin_top(24);
+            label.set_margin_bottom(12);
+
+            if let Some(parent) = label
+                .parent()
+                .and_then(|widget| widget.downcast::<gtk::Box>().ok())
+            {
+                parent.set_vexpand(true);
+                if let Some(last_child) = parent.last_child() {
+                    parent.reorder_child_after(&label, Some(&last_child));
+                }
+            }
+        }
+    }
+
     impl KpWindow {
         pub(super) fn load_window_size(&self) {
             let app = self.obj().kp_application();
@@ -194,10 +231,12 @@ mod imp {
             about.set_application_name(&gettext("Keypunch++"));
             about.set_developer_name("Brage Fuglseth\nEclipseGMD");
             about.set_developers(&["Brage Fuglseth https://bragefuglseth.no"]);
-            // Details renders comments as Pango markup, so display "D:<" literally.
-            about.set_comments(&glib::markup_escape_text(&gettext(
-                "What are you doing here, get back to typing!! D:<",
-            )));
+            let easter_egg = gettext("What are you doing here, get back to typing!! D:<");
+            let comments = format!(
+                "<span foreground=\"#ff0000\" size=\"small\">{}</span>",
+                glib::markup_escape_text(&easter_egg)
+            );
+            about.set_comments(&comments);
 
             about.add_link(&gettext("Donate"), "https://bragefuglseth.no/donate.html");
 
@@ -241,6 +280,10 @@ mod imp {
                     imp.focus_text_view();
                 }
             ));
+
+            about.connect_realize(move |about| {
+                position_easter_egg_at_bottom(about, &comments);
+            });
 
             about.present(Some(self.obj().upcast_ref::<gtk::Widget>()));
         }

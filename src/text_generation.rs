@@ -296,10 +296,6 @@ fn advanced_with_previous_words(language: Language, previous_words: &[String]) -
             &[
                 Punctuation::suffix(".", true, 0.6),
                 Punctuation::suffix(",", false, 1.0),
-                Punctuation::suffix(";", false, 0.1),
-                Punctuation::suffix(":", false, 0.2),
-                Punctuation::suffix("!", true, 0.3),
-                Punctuation::suffix("?", true, 0.3),
                 Punctuation::suffix("\u{202F};", false, 0.1),
                 Punctuation::suffix("\u{202F}:", false, 0.2),
                 Punctuation::suffix("\u{202F}!", true, 0.3),
